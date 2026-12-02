@@ -57,4 +57,4 @@ Claude Code · n8n · GA4 · Google Ads · Meta Ads · Naver Search Ads · Kakao
 ## Connect
 
 - GitHub — [@HARRIS-LEE-RGYU](https://github.com/HARRIS-LEE-RGYU)
-<!-- LinkedIn URL to be added -->
+- LinkedIn — [Harris Lee](https://www.linkedin.com/in/hakyu-lee-6a40731b1/)
