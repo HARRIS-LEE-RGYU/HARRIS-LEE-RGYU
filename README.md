@@ -58,3 +58,4 @@ Claude Code · n8n · GA4 · Google Ads · Meta Ads · Naver Search Ads · Kakao
 
 - GitHub — [@HARRIS-LEE-RGYU](https://github.com/HARRIS-LEE-RGYU)
 - LinkedIn — [Harris Lee](https://www.linkedin.com/in/hakyu-lee-6a40731b1/)
+- Portfolio — [Notion Portfolio (2026)](https://www.notion.so/fed055d57c66476a96915ba45d77883c)
